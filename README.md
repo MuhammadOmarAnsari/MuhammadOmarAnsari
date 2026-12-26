@@ -4,7 +4,7 @@ Quantitative finance & earth sciences · Mumbai
 
 I work on quantitative-finance and earth-science research, alongside machine-learning and systems projects. I'm aiming for a quantitative-finance-oriented major — mathematics, statistics, or computational finance, depending on the college — alongside a minor or dual major in geology or earth sciences. I'm not aiming for a software-engineering major.
 
-I finished 12th grade at Ryan International School, Kandivali, and 10th grade at Ashok Academy. Most of what I know comes from building projects: I usually start with something I don't fully understand, rebuild a smaller version of it, and compare what I get with how the original works. I design the systems and use AI coding tools to implement them, then verify the tests and results.
+I finished 12th grade at Ryan International School, Kandivali — where I took Physics, Chemistry, Mathematics, English, and Physical Education in 11th and 12th — and 10th grade at Ashok Academy, where I earned five Certificates of Excellence. Most of what I know comes from building projects: I usually start with something I don't fully understand, rebuild a smaller version of it, and compare what I get with how the original works. I design the systems and use AI coding tools to implement them, then verify the tests and results.
 
 [Portfolio](https://muhammadomaransari.github.io) · [Technical reports](https://muhammadomaransari.github.io/papers.html) · [Resume (PDF)](https://muhammadomaransari.github.io/assets/resume.pdf) · [studieswithomar@gmail.com](mailto:studieswithomar@gmail.com)
 
