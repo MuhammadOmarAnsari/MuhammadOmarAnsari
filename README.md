@@ -1,12 +1,26 @@
 # Omar Ansari
 
-Developer in Mumbai. I work on machine learning, systems, and independent technical reports.
+Quantitative finance & earth sciences · Mumbai
 
-I finished 12th grade in Mumbai in 2026. Most of what I know comes from building projects: I usually start with something I don't fully understand, rebuild a smaller version of it, and compare what I get with how the original works. I design the systems and use AI coding tools to implement them, then verify the tests and results.
+I work on quantitative-finance and earth-science research, alongside machine-learning and systems projects. I'm aiming for a quantitative-finance-oriented major — mathematics, statistics, or computational finance, depending on the college — alongside a minor or dual major in geology or earth sciences. I'm not aiming for a software-engineering major.
+
+I finished 12th grade at Ryan International School, Kandivali, and 10th grade at Ashok Academy. Most of what I know comes from building projects: I usually start with something I don't fully understand, rebuild a smaller version of it, and compare what I get with how the original works. I design the systems and use AI coding tools to implement them, then verify the tests and results.
 
 [Portfolio](https://muhammadomaransari.github.io) · [Technical reports](https://muhammadomaransari.github.io/papers.html) · [Resume (PDF)](https://muhammadomaransari.github.io/assets/resume.pdf) · [studieswithomar@gmail.com](mailto:studieswithomar@gmail.com)
 
 ## Selected work
+
+**momentum-exit-risk** — a technical report asking when a volatility limit should delay a momentum exit in U.S. equities. Across 27 research iterations, a volatility veto reduced maximum drawdown from 24.41% to 22.39% over 2012–2025 and improved mean returns on the worst 5% of days by 0.14 percentage points. The evidence is conditional and descriptive, not a claim of persistent outperformance.
+
+[Report (PDF, 18 pages)](https://muhammadomaransari.github.io/assets/papers/momentum-exit-risk-technical-report.pdf) · [Source](https://github.com/MuhammadOmarAnsari/momentum-exit-risk)
+
+**From Rock Belts to Share Prices** — a 37-page research synthesis connecting Himalayan hydropower and Gondwana coal to Indian GDP and listed equities. It includes a 71-station hydropower case study, 5,484 seasonal forecast windows, and event studies whose four pointwise 95% intervals all included zero. The results are retrospective and descriptive.
+
+[Report (PDF, 37 pages)](https://muhammadomaransari.github.io/assets/papers/rock-belts-to-share-prices-technical-report.pdf) · [Source](https://github.com/MuhammadOmarAnsari/rock-belts-to-share-prices)
+
+**xi-metric-877** — a toy network-stability model built on the 877 partitions of a 7-element set, with a synthetic 877-node simulation and a proposed AUROC falsification protocol that has not been run. The 877 count is the seventh Bell number; the consciousness interpretation is speculative.
+
+[Working note (PDF, 15 pages)](https://muhammadomaransari.github.io/assets/xi-metric-falsifiable-framework.pdf) · [Report (PDF, 18 pages)](https://muhammadomaransari.github.io/assets/papers/xi-metric-877-technical-report.pdf) · [Source](https://github.com/MuhammadOmarAnsari/xi-metric-sim)
 
 **PhiLLM-School** — a 9.108B-parameter sparse mixture-of-experts math language model with 264.4M active parameters per token, built for the 6 GB laptop-GPU class. Evaluated on synthetic-template math, not GSM8K or MATH.
 
